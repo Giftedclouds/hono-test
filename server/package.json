@@ -4,15 +4,14 @@
     "dev": "bun run --hot src/index.ts"
   },
   "dependencies": {
-    "@prisma/client": "^6.17.1",
-    "@prisma/extension-accelerate": "^2.0.2",
     "@types/jsonwebtoken": "^9.0.10",
     "dotenv": "^17.2.3",
     "hono": "^4.9.12",
-    "jsonwebtoken": "^9.0.2"
+    "mongoose": "8.7.0",
+    "uuid": "^13.0.0"
   },
   "devDependencies": {
     "@types/bun": "latest",
-    "prisma": "^6.17.1"
+    "@types/mongoose": "^5.11.97"
   }
 }
